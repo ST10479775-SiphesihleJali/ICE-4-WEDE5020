@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations</title>
+    <link rel="stylesheet" href="css-assets/scripts.css">
+</head>
+<body>
+    <div class="hero">
+        <h1>Travel Destinations Webpage</h1>
+        <p>Practice working with HTML structure</p>
+        <p>Use CSS for layout and styling</p>
+        <p>Implement JavaScript interactivity for both an accordion and a lightbox</p>
+    </div>
+
+    <div class="container">
+        <h2>Explore Destinations</h2>
+        
+        <!-- Accordion Section -->
+        <div class="accordion">
+            <div class="accordion-item">
+                <div class="accordion-header">Paris, France</div>
+                <div class="accordion-content">
+                    <div class="accordion-body">
+                        <p>Paris, the City of Light, is renowned for its timeless elegance and romantic ambiance. Home to iconic landmarks like the Eiffel Tower, Louvre Museum, and Notre-Dame Cathedral, Paris offers a perfect blend of art, culture, and cuisine.</p>
+                        <p>Stroll along the Champs-Élysées, explore charming neighborhoods like Montmartre, and indulge in world-class French pastries at local cafés. Paris is a dream destination for art lovers, food enthusiasts, and anyone seeking unforgettable experiences.</p>
+                        
+                        <div class="gallery">
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800', 'Eiffel Tower at sunset')">
+                                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400" alt="Paris">
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1431274172761-fca41d930114?w=800', 'Louvre Museum')">
+                                <img src="https://images.unsplash.com/photo-1431274172761-fca41d930114?w=400" alt="Louvre">
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800', 'Paris cityscape')">
+                                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=400" alt="Paris City">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">Tokyo, Japan</div>
+                <div class="accordion-content">
+                    <div class="accordion-body">
+                        <p>Tokyo is a vibrant metropolis where ancient traditions seamlessly blend with cutting-edge technology. Experience the serenity of historic temples, the excitement of bustling shopping districts, and the culinary delights of authentic Japanese cuisine.</p>
+                        <p>Visit the famous Shibuya Crossing, explore the peaceful gardens of the Imperial Palace, and immerse yourself in the anime culture of Akihabara. Tokyo offers endless discoveries around every corner.</p>
+                        
+                        <div class="gallery">
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800', 'Tokyo skyline at night')">
+                                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400" alt="Tokyo">
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=800', 'Traditional temple')">
+                                <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=400" alt="Temple">
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800', 'Shibuya crossing')">
+                                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=400" alt="Shibuya">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">Cape Town, South Africa</div>
+                <div class="accordion-content">
+                    <div class="accordion-body">
+                        <p>Cape Town is a breathtaking destination nestled between mountains and ocean. With its stunning natural beauty, rich history, and diverse culture, it's often called one of the most beautiful cities in the world.</p>
+                        <p>Hike up Table Mountain for panoramic views, visit the historic Robben Island, explore the colorful Bo-Kaap neighborhood, and enjoy wine tasting in the nearby Stellenbosch region. Cape Town offers adventure, relaxation, and unforgettable sunsets.</p>
+                        
+                        <div class="gallery">
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800', 'Table Mountain view')">
+                                <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=400" alt="Cape Town">
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1563656157432-67560011e209?w=800', 'Cape Town coastline')">
+                                <img src="https://images.unsplash.com/photo-1563656157432-67560011e209?w=400" alt="Coastline">
+                            </div>
+                            <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1570527141186-e391a3914c42?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870', 'Bo-Kaap colorful houses')">
+                                <img src="https://images.unsplash.com/photo-1591709599940-35ae4f9ad028?w=400" alt="Bo-Kaap">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+            <img id="lightbox-img" src="" alt="Lightbox Image">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script src="js-assets/scripts.js"></script>
+</body>
+</html>
